@@ -1,4 +1,4 @@
-export const SITE = 'https://kartikpal.netlify.app'
+export const SITE = 'https://kartikpal.vercel.app'
 
 /** One entry per real URL. The build writes an HTML file for each, so link previews are correct. */
 export const ROUTES: Record<string, { title: string; description: string }> = {
