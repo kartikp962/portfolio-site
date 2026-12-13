@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!--meta-->
+    <script>
+      // Set the theme before first paint.
+      try { var t = localStorage.getItem('kp-theme') } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+      document.documentElement.dataset.theme = t
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Kartik Pal, frontend engineer. <a href="/Kartik_Pal_Frontend_Engineer_Resume.pdf">Resume (PDF)</a>, <a href="mailto:kartikpal962@gmail.com">kartikpal962@gmail.com</a></noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
